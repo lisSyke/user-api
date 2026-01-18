@@ -1,0 +1,30 @@
+{
+  "name": "user-api",
+  "version": "1.0.0",
+  "description": "API REST de usuarios en Node.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev":"nodemon src/server.js"
+  },
+  "keywords": [
+    "backend",
+    "node",
+    "api"
+  ],
+  "author": "lisSyke",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "_comment_general": {
+    "general":"Configura el proyecto backend",
+    "Que_hace":"Indica nombre del proyecto, lista dependencias y define comandos, le dice a npm como ejec",
+    "Por_que":"Sin esto npm no sabe que instalar y el proyc no se reproduce"
+  }
+}
+
